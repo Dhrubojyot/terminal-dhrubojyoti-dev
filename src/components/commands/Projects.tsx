@@ -56,27 +56,27 @@ const Projects: React.FC = () => {
 const projects = [
   {
     id: 1,
-    title: "Sat Naing's Blog",
-    desc: "My personal blog where I can write down my thoughts and experiences.",
-    url: "https://satnaing.dev/blog/",
+    title: "DevDoodle, The Complete Platform for both Code⚡Sketch.",
+    desc: "Dev Doodle is where code meets creativity. It’s a collaborative space for developers and designers to build, sketch, and innovate together.",
+    url: "https://youtu.be/qb6LNpf0Pvg",
   },
   {
     id: 2,
-    title: "Haru Fashion",
-    desc: "An ecommerce web application where users can browse various products and make purchases.",
-    url: "https://haru-fashion.vercel.app/",
+    title: "Built an AI Agent That Controls My Browser! | Gemini LLM ⚡",
+    desc: "I built an AI agent that controls my browser using Gemini LLM. It can perform tasks like searching the web, understand natural language prompts, perform real tasks like searching, scrolling, and clicking etc.",
+    url: "https://youtu.be/E_4J0S-0Yd4",
   },
   {
     id: 3,
-    title: "Haru API",
-    desc: "A RESTful API developed for the Haru fashion ecommerce project.",
-    url: "https://satnaing.github.io/haru-api/",
+    title: "InnovateX Engineers Community",
+    desc: "I am the convenor and the developer of InnovateX Engineers Community. It is a tech community with 450+ members across the globe and where students and professionals can connect, share knowledge, and collaborate on projects.",
+    url: "https://innovatexcommunity.netlify.app/",
   },
   {
     id: 4,
-    title: "AstroPaper Blog Theme",
-    desc: "A minimal, accessible and SEO-friendly Astro blog theme.",
-    url: "https://astro-paper.pages.dev/",
+    title: "J A R V I S 🤖",
+    desc: "I’ve created JARVIS, an AI voice assistant for my college, capable of providing all the essential information about the institution. It includes various features such as sending location, making emergency calls via voice commands, setting alarms, managing dates and time, playing music, performing calculations, and even telling jokes.",
+    url: "https://tpijarvis.netlify.app/",
   },
 ];
 
