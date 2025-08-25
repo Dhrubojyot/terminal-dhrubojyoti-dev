@@ -31,6 +31,8 @@ export const PreWrapper = styled.div`
 export const PreNameMobile = styled.pre`
   margin-top: 0.5rem;
   margin-bottom: 1.5rem;
+  font-size: 0.55rem;
+  line-height: 1.1;
 
   @media (min-width: 550px) {
     display: none;
@@ -46,10 +48,12 @@ export const PreImg = styled.pre`
 export const Seperator = styled.div`
   margin-top: 0.75rem;
   margin-bottom: 0.75rem;
+  font-size: 0.9rem;
 `;
 
 export const Cmd = styled.span`
   color: ${({ theme }) => theme.colors?.primary};
+  font-size: 0.9rem;
 `;
 
 export const Link = styled.a`
